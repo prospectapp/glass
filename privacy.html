@@ -1,54 +1,722 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Glass Bureau: Privacy and Support</title>
+<title>Glass Bureau — Privacy &amp; Support</title>
+<meta name="description" content="Privacy details and support contact for every Glass Bureau app. Local-first, zero telemetry, no accounts.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#020712">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://glassbureau.ca/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Glass Bureau — Privacy &amp; Support">
+<meta property="og:description" content="Privacy details and support contact for every Glass Bureau app. Local-first, zero telemetry, no accounts.">
+<meta property="og:url" content="https://glassbureau.ca/privacy.html">
+<meta property="og:image" content="https://glassbureau.ca/og.png">
 <style>
-:root { --bg:#f6f6f8; --card:#fff; --text:#1d1d1f; --muted:#6e6e73; --accent:#0a66d8; }
-@media (prefers-color-scheme: dark) { :root { --bg:#111114; --card:#1c1c20; --text:#f2f2f5; --muted:#a1a1a8; --accent:#5aa2ff; } }
-body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
-main { max-width:760px; margin:0 auto; padding:40px 16px 80px; }
-h1 { font-size:32px; margin:0 0 8px; } h2 { font-size:20px; margin:0 0 8px; }
-.lede { color:var(--muted); } nav { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0; }
-nav a { color:var(--accent); text-decoration:none; background:var(--card); padding:4px 10px; border-radius:999px; font-size:14px; }
-section { background:var(--card); border-radius:16px; padding:20px 22px; margin:14px 0; scroll-margin-top:16px; }
-section p { margin:8px 0; } footer { color:var(--muted); font-size:14px; margin-top:32px; }
-p a { color:var(--accent); }
-</style></head><body><main>
-<h1>Glass Bureau: Privacy and Support</h1>
-<p class="lede">Find each app's privacy details and support contact below. Local storage, network access and optional services are described in the relevant app section.</p>
-<p><strong>Support and questions:</strong> <a href="mailto:hello@glassbureau.ca">hello@glassbureau.ca</a></p>
-<nav><a href="#awake">Glass Awake</a><a href="#color">Glass Color</a><a href="#stats">Glass Stats</a><a href="#clipboard">Glass Clipboard</a><a href="#rightclick">Glass Right Click</a><a href="#health">Glass Battery Health</a><a href="#relay">Glass Relay</a><a href="#browser">Glass Browser</a></nav>
-<section id="awake"><h2>Glass Awake</h2><p>Glass Awake works locally on your Mac. It does not send your settings, app choices or download information to the developer or a server.</p><p><strong>Your settings</strong> (your usual duration and options) are saved on your Mac.</p><p><strong>Downloads folder</strong> (only if you choose &quot;Until downloads finish&quot;): Glass Awake checks filenames for recognized unfinished-download extensions. It does not read file contents, save the filenames or send files. Stopping the session stops these checks.</p><p><strong>Open apps.</strong> Glass Awake lists running apps so you can choose one. If you choose &quot;While an app is open&quot; or add an app under &quot;Automatically&quot;, it checks whether that app is still open. Names and identifiers of apps added under Automatically are saved on your Mac until you remove them from that list. It does not read those apps&#x27; documents or save a history of their use.</p><p><strong>Shared appearance.</strong> The appearance color chosen through the gear menu is saved locally in a Glass app group so your other Glass apps can use the same preference.</p><p>Other Awake settings and app choices are not shared through that group.</p><p><strong>Network.</strong> Glass Awake does not connect to the internet. The Privacy Policy and Support item opens this page in your browser.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="color"><h2>Glass Color</h2><p>Glass Color processes picked colors locally on your Mac. It does not send your picks, preferences or clipboard contents to the developer or a server.</p><p><strong>Recent colors.</strong> The macOS color sampler supplies the color you choose. Up to 24 distinct recent colors are saved on your Mac. New picks replace older entries when the limit is reached. The gear menu&#x27;s &quot;Clear Recent Colors&quot; command removes the saved colors and current selection.</p><p><strong>Your settings.</strong> Your preferred copy format and automatic-copy setting are saved on your Mac.</p><p><strong>Clipboard.</strong> Copying writes the selected color value to the macOS clipboard. Glass Color does not read your clipboard. Clearing recent colors does not clear a value already copied; copying another item replaces it. Copied values are subsequently handled by macOS and the apps you paste into.</p><p><strong>Shared appearance.</strong> The appearance color chosen through the gear menu is saved locally in a Glass app group so your other Glass apps can use the same preference.</p><p>Picked colors, recent colors and copy preferences are not shared through that group.</p><p><strong>Network.</strong> Glass Color does not connect to the internet. The Privacy Policy and Support item opens this page in your browser.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="stats"><h2>Glass Stats</h2><p>Glass Stats reads system activity on your Mac to display processor, graphics, memory, network and disk statistics where available. It does not send those readings or your preferences to the developer or a server.</p><p><strong>Graph history.</strong> Up to 90 samples are kept in memory, approximately three minutes at the normal refresh rate. Older samples are replaced automatically. These readings are not saved to disk and are discarded when the app quits.</p><p><strong>Your settings.</strong> Display preferences are saved on your Mac. Network readings are byte counters; the app does not inspect traffic contents. Disk readings describe activity and available space; the app does not read your documents.</p><p><strong>Shared appearance.</strong> The appearance color chosen through the gear menu is saved locally in a Glass app group so your other Glass apps can use the same preference.</p><p>System readings and other Stats preferences are not shared through that group.</p><p><strong>Network.</strong> Glass Stats does not connect to the internet. The Privacy Policy and Support item opens this page in your browser.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="clipboard"><h2>Glass Clipboard</h2><p>Clipboard history is stored locally on your Mac and is not sent to the developer or anyone else.</p><p><strong>Clipboard history.</strong> Glass Clipboard saves supported items you copy so you can find them again. Items marked concealed by the source app are not saved. Passwords and other sensitive text without that marker can be saved, so pause history before copying them. Clear History removes unpinned entries; pinned entries can be deleted individually.</p><p><strong>Screenshots</strong> (optional): if you turn on Copy New Screenshots, Glass Clipboard checks for new screenshots only in the folder you choose and copies them to the clipboard without changing the original files.</p><p><strong>Network.</strong> Glass Clipboard does not connect to the internet.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="rightclick"><h2>Glass Right Click</h2><p>Glass Right Click does not collect, store or share any personal information.</p><p>Glass Right Click makes and moves files only when you choose New File or Paste in Finder, and only in the folders you allow. Custom templates you add are copied into the app&#x27;s local storage on your Mac. It never connects to the internet, and nothing is sent anywhere.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="health"><h2>Glass Battery Health</h2><p>Glass Battery Health does not collect, store or share any personal information.</p><p><strong>Battery readings.</strong> The app reads your Mac&#x27;s battery capacity, charge cycles and temperature from macOS and keeps one reading a day in its own local storage on your Mac so it can show how your battery changes over time. This history never leaves your Mac unless you export it yourself.</p><p><strong>Network.</strong> Glass Battery Health does not connect to the internet.</p><p><strong>Notifications</strong> (optional) are created locally on your Mac.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="relay"><h2>Glass Relay</h2><p>This policy covers Glass Relay for Mac and the Glass Relay app for Android phones. Glass Relay does not collect, store or share any personal information: everything goes only between your own phone and your own Mac.</p><p><strong>Notifications.</strong> The phone app reads your phone&#x27;s notifications (with the Notification access you give it) and sends them to the Mac you paired with, sealed end to end with keys made when you paired so only that Mac can read them. On the Mac they are kept in memory only and are gone when you quit. Apps you hide are not sent.</p><p><strong>Files, pictures, copied text and links.</strong> These go to your other device only when you send them, share them, or turn on the matching option (such as sending copied text and pictures from the Mac, off until you turn it on). Files arrive in the Downloads folder of the device that receives them. A link you share from the phone opens in your Mac&#x27;s browser.</p><p><strong>How it connects.</strong> Over Bluetooth, and over your local network when both devices are on the same one. Nothing goes through the internet or any server. Big files can go by AirDrop and Quick Share, which belong to Apple, Google and Samsung and work under their own policies.</p><p><strong>Kept on your devices.</strong> Each device keeps its own key, the paired device&#x27;s public key and name, and your settings. Nothing is held by the developer, so there is no account or server data to delete.</p><p><strong>No analytics, advertising or tracking</strong> of any kind.</p></section>
-<section id="browser">
-<h2>Glass Browser</h2>
-<p>Glass Browser has no browsing analytics or advertising and does not send browsing data to the Glass developer. Websites and optional AI services receive information as described below and have their own policies. No Glass account is required.</p>
-<h3>Browsing data on your Mac</h3>
-<p>Regular tabs, spaces, bookmarks, history, website cookies and settings are kept on your Mac. Spaces keep separate website cookies and sign-ins. Passwords you choose to save or import are stored in the Mac&#x27;s Keychain. Glass does not operate a sync service for this data.</p>
-<p>Private windows use temporary website data and do not add browsing history. Explicitly saved bookmarks, passwords and downloaded files remain after a private window closes. A Locked Space is different: it saves its tabs, bookmarks, history and supported sign-in cookies in an encrypted local vault for later use. It is unlocked with a separate password or supported Mac authentication. Some sites may require you to sign in again.</p>
-<p>Local data remains until it is removed or replaced. Use History &gt; Show All History &gt; Clear History to remove browsing history. Delete bookmarks and saved passwords in their respective libraries. Deleting a Space removes its tabs and requests removal of that Space&#x27;s website data; it does not clear the shared history, bookmarks or saved passwords. Downloaded and exported files remain wherever you save them. Locked Space data remains in its encrypted vault between uses. Removing the application is not a promise that files, Keychain items or backups are erased.</p>
-<p>When you choose a copy command, the copied material is placed on the macOS clipboard, where other software or macOS clipboard features may use it. Camera and microphone access is requested only for a website that asks and requires your approval. Websites you visit, searches you submit and files you upload are handled by those sites under their own policies.</p>
-<h3>AI on your Mac</h3>
-<p>On-device Apple Intelligence processes supported assistant requests on your Mac. Glass can also run a compatible model file on your Mac. You can import a file you already have or choose to download a starter model from Hugging Face. Downloading sends a file request to Hugging Face and its download infrastructure, which can see your IP address and the requested file. Glass verifies the downloaded model before making it available. Your prompts, conversations and tabs stay on your Mac when using this model. Optional Ollama and LM Studio connections send prompts and page material to their local server on this Mac. Those applications manage their own models, storage and behavior; requesting an Ollama model download contacts its model service. Using local AI does not itself send page content to a Glass server.</p>
-<h3>Optional cloud AI</h3>
-<p>The App Store version lets you choose OpenAI or Anthropic and connect your own API key. The selected provider is used for page summaries, questions, comparisons, space recaps, tab grouping and Do It. These connections are optional. Choosing a cloud provider does not automatically authorize sharing a page.</p>
-<p>In Do It’s Chat mode, sending a message to a cloud model sends your typed text and recent turns in that conversation to your chosen provider. Chat uses text you enter. If you choose “Discuss this answer in Chat” after a browser task, its displayed question and answer become part of the conversation and can be included in later messages. Glass holds the chat for each open tab in memory during the session.</p>
-<p>For page-based AI, Glass identifies the provider and the pages or tab details to be shared and asks for your approval. Summaries, questions and comparisons share text and links from the listed pages, along with your prompt and relevant conversation context. Space recaps and tab grouping share listed tab titles and site names. Do It’s Browser Task mode shares the approved tab&#x27;s text, titles, links and tool results, including pages visited during that task. It may open up to eight result tabs without reading those tabs. Other tabs and private or locked spaces are excluded from a Do It task. Clicks and form actions require separate approval. Stop ends further task activity; it cannot recall information already sent.</p>
-<p>Cloud page reads omit editable field values and drafts. This does not remove personal information from other page text. Information you approve can include personal information visible on that page. URL and DNS screening blocks detected local and private network destinations, but WebKit resolves connections independently and can load subresources; the screening is not a network firewall or a guarantee against DNS rebinding.</p>
-<p>API keys are stored in this Mac&#x27;s Keychain and are used to authenticate requests directly to the selected provider. They are not synced by Glass. Connecting or refreshing a model catalog contacts the provider without sending page content. Disconnect removes the usable credential from this Mac; provider-side records and account settings remain controlled by the provider.</p>
-<p>Approved page content, prompts and account identifiers may be retained by the provider under its terms. Retention, training settings, billing and eligibility depend on the service and account: <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> and <a href="https://privacy.claude.com/">Anthropic</a>. Glass does not promise zero retention. OpenAI Responses requests use <code>store: false</code>; that setting does not override other provider retention rules. Use the provider&#x27;s account controls for its stored data and privacy choices.</p>
-<p>Separately distributed personal builds may also offer ChatGPT account sign-in and Google Gemini. ChatGPT access and refresh tokens are stored in Keychain, and sign-in uses a temporary local callback. Disconnect attempts remote revocation and reports the result. Gemini API use is governed by <a href="https://ai.google.dev/gemini-api/terms">Google&#x27;s terms</a>, including account, age, region and use restrictions; Google may use unpaid API content to improve its products. These personal-build connections are not included in the App Store version.</p>
-<h3>Connections to other AI apps</h3>
-<p>AI Apps is off until you enable it. A compatible external AI app can start the connector bundled with Glass Browser and ask to use a Space. You approve access for each session and Space. The external app receives the page information it reads and follows its own provider&#x27;s policies. The connector does not expose Glass&#x27;s saved-password, history or bookmark libraries. Stop revokes session access; turning AI Apps off stops the local listener. This cannot erase data an external app already received.</p>
-<p>The connector communicates with Glass Browser only over the Mac&#x27;s loopback interface. The Glass app group stores the shared appearance preference and the local connector&#x27;s port and authorization token. These connection details are removed when the listener stops normally. Browsing history, saved passwords and cloud API keys are not placed in the shared app group.</p>
-<h3>Contact</h3>
-<p>For help with Glass Browser or a privacy question, email <a href="mailto:hello@glassbureau.ca">hello@glassbureau.ca</a>. If you contact support, your email and the information you choose to include are received and used to answer your request. Do not send passwords or API keys.</p>
-<p>Last updated: November 24, 2026</p>
-</section>
-<section id="more"><h2>More Glass apps</h2><p>More Glass apps are in development. Each app’s privacy details will appear on this page when it is released.</p></section>
-<footer>Last updated December 2026.</footer>
-</main></body></html>
+@property --rim-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+:root{
+  --bg:#020712;
+  --text:#f3f7fc;
+  --muted:#8fa3bd;
+  --line:rgba(255,255,255,.085);
+  --accent:#34e89e;
+  --accent-2:#2dd4bf;
+  --accent-3:#928cff;
+  --accent-rgb:52,232,158;
+  --accent2-rgb:45,212,191;
+  --accent3-rgb:146,140,255;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:var(--bg)}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font:16.5px/1.62 system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:clip;
+}
+
+body::after{
+  content:"";position:fixed;inset:0;z-index:95;pointer-events:none;opacity:.026;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.cursor-aurora{
+  position:fixed;left:0;top:0;width:620px;height:620px;margin:-310px 0 0 -310px;
+  border-radius:50%;pointer-events:none;z-index:6;mix-blend-mode:screen;opacity:0;
+  background:radial-gradient(circle, rgba(var(--accent2-rgb),.10) 0%, rgba(var(--accent3-rgb),.045) 38%, transparent 68%);
+  transition:opacity .5s ease;will-change:transform;
+}
+body.pointer-active .cursor-aurora{opacity:1}
+
+a{color:var(--accent-2);text-decoration-thickness:1px;text-underline-offset:3px}
+p{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:10px}
+.wrap{max-width:920px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
+
+.nav{
+  position:sticky;top:0;z-index:60;
+  background:rgba(2,7,18,.46);
+  backdrop-filter:blur(26px) saturate(170%);
+  -webkit-backdrop-filter:blur(26px) saturate(170%);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:background .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+.nav.scrolled{
+  background:rgba(2,7,18,.84);
+  border-bottom-color:rgba(255,255,255,.11);
+  box-shadow:0 16px 40px -20px rgba(0,0,0,.8);
+}
+.progress{
+  position:absolute;left:0;bottom:-1px;height:2px;width:100%;
+  background:linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent-3));
+  transform-origin:0 50%;transform:scaleX(0);
+  box-shadow:0 0 14px rgba(var(--accent2-rgb),.8);
+  pointer-events:none;
+}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;height:66px}
+.brand{
+  display:inline-flex;align-items:center;gap:11px;
+  color:var(--text);text-decoration:none;font-weight:630;font-size:15.5px;letter-spacing:-.015em;
+}
+.brand img{
+  width:30px;height:30px;border-radius:8px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.18), 0 4px 18px rgba(var(--accent2-rgb),.32);
+  transition:transform .35s var(--ease);
+}
+.brand:hover img{transform:scale(1.08) rotate(-3deg)}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:14.5px}
+.nav-links a{color:var(--muted);text-decoration:none;position:relative;padding:4px 0;transition:color .2s ease}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-3));
+  transform:scaleX(0);transform-origin:center;transition:transform .3s var(--ease);
+}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+
+.hero-wrap{
+  position:sticky;top:0;z-index:1;overflow:hidden;
+  min-height:min(54vh,470px);
+  display:flex;align-items:center;
+}
+.hero-bg{
+  position:absolute;inset:-10%;z-index:0;pointer-events:none;
+  background:url("img/bureau-banner.jpg") center 68% / cover no-repeat;
+  opacity:.82;
+  animation:causticDrift 24s ease-in-out infinite alternate;
+  will-change:transform;
+}
+#caustics{
+  position:absolute;inset:0;width:100%;height:100%;z-index:1;
+  pointer-events:none;mix-blend-mode:screen;opacity:.8;
+}
+.hero-wash{
+  position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:
+    radial-gradient(ellipse 68% 60% at 22% 88%, rgba(var(--accent3-rgb),.22), transparent 64%),
+    radial-gradient(ellipse 64% 58% at 78% 72%, rgba(var(--accent-rgb),.18), transparent 64%),
+    linear-gradient(180deg, rgba(2,7,18,.34) 0%, rgba(2,7,18,.48) 60%, var(--bg) 100%);
+}
+@keyframes causticDrift{
+  0%{transform:scale(1.04) translate3d(0,0,0)}
+  50%{transform:scale(1.09) translate3d(-1.4%,-1.2%,0)}
+  100%{transform:scale(1.06) translate3d(1.2%,-2%,0)}
+}
+
+.hero{
+  position:relative;z-index:3;width:100%;
+  padding:64px 0 74px;text-align:center;
+  will-change:transform,opacity;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:7px 15px;border-radius:999px;margin-bottom:18px;
+  font-size:12.5px;font-weight:580;letter-spacing:.09em;text-transform:uppercase;
+  color:#d2f6ee;
+  background:rgba(8,20,38,.62);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 0 0 1px rgba(var(--accent2-rgb),.26);
+  animation:heroIn .9s var(--ease) both;
+}
+.eyebrow i{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 12px var(--accent);
+  animation:pulseDot 2.6s ease-in-out infinite;
+}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.78)}}
+
+h1{
+  margin:0 0 16px;
+  font-size:clamp(40px,6vw,68px);
+  line-height:1.02;font-weight:750;letter-spacing:-.045em;
+  background:linear-gradient(110deg, #ffffff 18%, #d4fbf2 46%, #dcdbff 74%, #ffffff 96%);
+  background-size:240% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:heroIn .95s var(--ease) .08s both, titleShimmer 10s ease-in-out 1.2s infinite;
+}
+@keyframes titleShimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+.lede{
+  margin:0 auto;max-width:54ch;text-wrap:balance;
+  font-size:clamp(17px,1.9vw,20px);line-height:1.5;letter-spacing:-.01em;
+  color:#c8d8eb;
+  animation:heroIn .95s var(--ease) .16s both;
+}
+
+.hero-actions{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px;
+  animation:heroIn .95s var(--ease) .24s both;
+}
+
+.btn{
+  position:relative;overflow:hidden;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:46px;padding:0 22px;border-radius:999px;
+  font-weight:620;font-size:14.5px;text-decoration:none;white-space:nowrap;
+  transform:translate3d(var(--tx,0px), var(--ty,0px), 0);
+  transition:transform .28s var(--ease), box-shadow .28s var(--ease), background .25s ease;
+  will-change:transform;
+}
+.btn::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg, transparent 20%, rgba(255,255,255,.52) 50%, transparent 80%);
+  transform:translateX(-140%);transition:transform .7s var(--ease);
+}
+.btn:hover::after{transform:translateX(140%)}
+.btn-primary{
+  background:linear-gradient(135deg, #f8fffe, #cdf8ec);
+  color:#031120;
+  box-shadow:0 14px 36px -10px rgba(var(--accent-rgb),.52), inset 0 1px 0 #fff;
+}
+.btn-primary:hover{box-shadow:0 20px 44px -8px rgba(var(--accent-rgb),.72), inset 0 1px 0 #fff}
+.btn-ghost{
+  background:rgba(10,22,42,.60);color:#e6f0fc;
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 0 0 1px rgba(255,255,255,.13);
+}
+.btn-ghost:hover{
+  background:rgba(18,36,66,.76);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24), 0 0 0 1px rgba(var(--accent2-rgb),.42);
+}
+
+@keyframes heroIn{
+  from{opacity:0;transform:translateY(22px);filter:blur(8px)}
+  to{opacity:1;transform:none;filter:none}
+}
+
+.page-sheet{
+  position:relative;z-index:5;
+  background:linear-gradient(180deg, rgba(4,10,22,.98) 0%, var(--bg) 160px);
+  border-top:1px solid rgba(255,255,255,.11);
+  border-radius:36px 36px 0 0;
+  margin-top:-26px;
+  box-shadow:0 -36px 96px -12px rgba(0,0,0,.95), inset 0 1px 0 rgba(255,255,255,.15);
+  padding:42px 0 20px;
+}
+
+.jump-wrap{
+  position:sticky;top:76px;z-index:20;
+  margin:0 0 32px;
+  display:flex;justify-content:center;
+}
+.jump-nav{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:7px;
+  padding:8px 10px;border-radius:20px;
+  background:rgba(6,14,28,.78);
+  backdrop-filter:blur(22px) saturate(160%);
+  -webkit-backdrop-filter:blur(22px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px var(--line), 0 20px 44px -18px rgba(0,0,0,.85);
+}
+.jump-nav a{
+  color:#b9cce2;text-decoration:none;
+  padding:6px 13px;border-radius:999px;font-size:13.5px;font-weight:540;
+  transition:color .2s ease, background .2s ease, box-shadow .2s ease, transform .2s var(--ease);
+}
+.jump-nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.jump-nav a.is-active{
+  color:#031120;
+  background:linear-gradient(135deg, #e8fff9, #9ff4dd);
+  box-shadow:0 6px 20px -6px rgba(var(--accent-rgb),.65);
+}
+
+.glass-card{
+  --mx:50%;--my:50%;
+  position:relative;overflow:hidden;
+  background:linear-gradient(155deg, rgba(13,26,48,.62), rgba(5,12,26,.86));
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.11), 0 0 0 1px var(--line), 0 30px 70px -30px rgba(0,0,0,.9);
+  border-radius:28px;
+  padding:32px 36px;
+  margin:22px 0;
+  scroll-margin-top:156px;
+  transition:box-shadow .4s var(--ease), transform .4s var(--ease);
+}
+.glass-card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;z-index:1;
+  background:radial-gradient(540px circle at var(--mx) var(--my), rgba(var(--accent2-rgb),.13), transparent 55%);
+  transition:opacity .35s ease;
+}
+.glass-card::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:1.25px;pointer-events:none;opacity:0;z-index:3;
+  background:radial-gradient(380px circle at var(--mx) var(--my), rgba(var(--accent-rgb),.68), rgba(var(--accent3-rgb),.28) 48%, transparent 72%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  transition:opacity .35s ease;
+}
+.glass-card:hover::before,.glass-card:hover::after{opacity:1}
+
+.unreleased{display:none}
+.unreleased:target{display:block;opacity:1;transform:none;filter:none}
+.glass-card:target{
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.22),
+    0 0 0 1.5px rgba(var(--accent-rgb),.62),
+    0 0 56px -14px rgba(var(--accent2-rgb),.45),
+    0 30px 70px -28px rgba(0,0,0,.92);
+}
+
+.card-inner{position:relative;z-index:2}
+.card-head{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;
+  margin-bottom:14px;padding-bottom:14px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.glass-card h2{
+  margin:0;font-size:clamp(22px,2.4vw,27px);font-weight:710;letter-spacing:-.028em;color:#fff;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:5px 12px;border-radius:999px;
+  font-size:12px;font-weight:580;letter-spacing:.03em;
+  color:#c8f8eb;
+  background:rgba(var(--accent-rgb),.10);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px rgba(var(--accent-rgb),.24);
+}
+.badge::before{
+  content:"";width:6px;height:6px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 9px var(--accent);
+}
+.badge.hybrid{
+  color:#d9dcff;
+  background:rgba(var(--accent3-rgb),.12);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12), 0 0 0 1px rgba(var(--accent3-rgb),.28);
+}
+.badge.hybrid::before{
+  background:var(--accent-3);box-shadow:0 0 9px var(--accent-3);
+}
+
+.glass-card h3{
+  margin:24px 0 8px;font-size:17px;font-weight:650;letter-spacing:-.015em;color:#e8f2fd;
+}
+.glass-card p{margin:11px 0;color:#c9d8ea}
+.glass-card strong{color:#f5f9ff;font-weight:630}
+.glass-card p a{color:var(--accent-2);text-decoration:underline;text-decoration-color:rgba(var(--accent2-rgb),.4)}
+.glass-card p a:hover{color:#fff;text-decoration-color:var(--accent)}
+code{
+  background:rgba(255,255,255,.09);color:#e6f6ff;
+  padding:2px 7px;border-radius:7px;font-size:14px;
+  font-family:ui-monospace,"SF Mono",Menlo,monospace;
+}
+.updated{display:inline-block;margin-top:8px;font-size:13.5px;color:var(--muted)}
+
+footer{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 24px;
+  margin-top:44px;padding:28px 0 46px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:14.5px;
+}
+footer a{color:var(--muted);text-decoration:none;transition:color .2s ease}
+footer a:hover{color:#fff}
+
+.reveal{
+  opacity:0;transform:translateY(28px) scale(.985);filter:blur(6px);
+  transition:opacity .8s var(--ease), transform .8s var(--ease), filter .8s var(--ease);
+}
+.reveal.in{opacity:1;transform:none;filter:none}
+
+@media (max-width:720px){
+  .wrap,.nav-inner{padding:0 18px}
+  .nav-links{gap:16px;font-size:14px}
+  .hero{padding:48px 0 56px}
+  .page-sheet{border-radius:26px 26px 0 0;padding-top:28px}
+  .jump-wrap{position:static;margin-bottom:22px}
+  .glass-card{padding:24px 22px;border-radius:22px;scroll-margin-top:86px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none;filter:none}
+  #caustics,.cursor-aurora{display:none}
+  .hero-wrap{position:relative}
+  .page-sheet{margin-top:0;border-radius:0}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor-aurora" id="aurora" aria-hidden="true"></div>
+
+<nav class="nav" id="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <img src="img/bureau-mark.png" alt="" width="30" height="30">
+      <span>Glass Bureau</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#apps">Apps</a>
+      <a href="privacy.html" class="active" aria-current="page">Privacy</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</nav>
+
+<header class="hero-wrap" id="hero">
+  <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+  <canvas id="caustics" aria-hidden="true"></canvas>
+  <div class="hero-wash" aria-hidden="true"></div>
+  <div class="wrap hero" id="heroInner">
+    <div><span class="eyebrow"><i></i>Zero Telemetry · Local First</span></div>
+    <h1>Privacy &amp; Support</h1>
+    <p class="lede">Find each app’s privacy details and support contact below. Local storage, network access, and optional services are described in the relevant app section.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary magnetic" href="mailto:hello@glassbureau.ca">hello@glassbureau.ca</a>
+      <a class="btn btn-ghost magnetic" href="index.html">← Back to apps</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-sheet">
+<main class="wrap">
+  <div class="jump-wrap">
+    <nav class="jump-nav" aria-label="Jump to an app">
+      <a href="#color">Color</a>
+      <a href="#stats">Stats</a>
+    </nav>
+  </div>
+
+  <section class="glass-card reveal unreleased" id="awake">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Awake</h2>
+        <span class="badge">Offline · No Network</span>
+      </div>
+      <p>Glass Awake works locally on your Mac. It does not send your settings, app choices or download information to the developer or a server.</p>
+      <p><strong>Your settings</strong> (your usual duration and options) are saved on your Mac.</p>
+      <p><strong>Downloads folder</strong> (only if you choose &quot;Until downloads finish&quot;): Glass Awake checks filenames for recognized unfinished-download extensions. It does not read file contents, save the filenames or send files. Stopping the session stops these checks.</p>
+      <p><strong>Open apps.</strong> Glass Awake lists running apps so you can choose one. If you choose &quot;While an app is open&quot; or add an app under &quot;Automatically&quot;, it checks whether that app is still open. Names and identifiers of apps added under Automatically are saved on your Mac until you remove them from that list. It does not read those apps&#x27; documents or save a history of their use.</p>
+      <p><strong>Shared appearance.</strong> The appearance color chosen through the gear menu is saved locally in a Glass app group so your other Glass apps can use the same preference.</p>
+      <p>Other Awake settings and app choices are not shared through that group.</p>
+      <p><strong>Network.</strong> Glass Awake does not connect to the internet. The Privacy Policy and Support item opens this page in your browser.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal" id="color">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Color</h2>
+        <span class="badge">Offline · No Network</span>
+      </div>
+      <p>Glass Color processes picked colors locally on your Mac. It does not send your picks, preferences or clipboard contents to the developer or a server.</p>
+      <p><strong>Recent colors.</strong> The macOS color sampler supplies the color you choose. Up to 24 distinct recent colors are saved on your Mac. New picks replace older entries when the limit is reached. The gear menu&#x27;s &quot;Clear Recent Colors&quot; command removes the saved colors and current selection.</p>
+      <p><strong>Your settings.</strong> Your preferred copy format and automatic-copy setting are saved on your Mac.</p>
+      <p><strong>Clipboard.</strong> Copying writes the selected color value to the macOS clipboard. Glass Color does not read your clipboard. Clearing recent colors does not clear a value already copied; copying another item replaces it. Copied values are subsequently handled by macOS and the apps you paste into.</p>
+      <p><strong>Shared appearance.</strong> The appearance color chosen through the gear menu is saved locally in a Glass app group so your other Glass apps can use the same preference.</p>
+      <p>Picked colors, recent colors and copy preferences are not shared through that group.</p>
+      <p><strong>Network.</strong> Glass Color does not connect to the internet. The Privacy Policy and Support item opens this page in your browser.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal" id="stats">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Stats</h2>
+        <span class="badge">Offline · No Network</span>
+      </div>
+      <p>Glass Stats reads system activity on your Mac to display processor, graphics, memory, network and disk statistics where available. It does not send those readings or your preferences to the developer or a server.</p>
+      <p><strong>Graph history.</strong> Up to 90 samples are kept in memory, approximately three minutes at the normal refresh rate. Older samples are replaced automatically. These readings are not saved to disk and are discarded when the app quits.</p>
+      <p><strong>Your settings.</strong> Display preferences are saved on your Mac. Network readings are byte counters; the app does not inspect traffic contents. Disk readings describe activity and available space; the app does not read your documents.</p>
+      <p><strong>Shared appearance.</strong> The appearance color chosen through the gear menu is saved locally in a Glass app group so your other Glass apps can use the same preference.</p>
+      <p>System readings and other Stats preferences are not shared through that group.</p>
+      <p><strong>Network.</strong> Glass Stats does not connect to the internet. The Privacy Policy and Support item opens this page in your browser.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal unreleased" id="clipboard">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Clipboard</h2>
+        <span class="badge">Offline · No Network</span>
+      </div>
+      <p>Clipboard history is stored locally on your Mac and is not sent to the developer or anyone else.</p>
+      <p><strong>Clipboard history.</strong> Glass Clipboard saves supported items you copy so you can find them again. Items marked concealed by the source app are not saved. Passwords and other sensitive text without that marker can be saved, so pause history before copying them. Clear History removes unpinned entries; pinned entries can be deleted individually.</p>
+      <p><strong>Screenshots</strong> (optional): if you turn on Copy New Screenshots, Glass Clipboard checks for new screenshots only in the folder you choose and copies them to the clipboard without changing the original files.</p>
+      <p><strong>Network.</strong> Glass Clipboard does not connect to the internet.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal unreleased" id="rightclick">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Right Click</h2>
+        <span class="badge">Offline · No Network</span>
+      </div>
+      <p>Glass Right Click does not collect, store or share any personal information.</p>
+      <p>Glass Right Click makes and moves files only when you choose New File or Paste in Finder, and only in the folders you allow. Custom templates you add are copied into the app&#x27;s local storage on your Mac. It never connects to the internet, and nothing is sent anywhere.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal unreleased" id="health">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Battery Health</h2>
+        <span class="badge">Offline · No Network</span>
+      </div>
+      <p>Glass Battery Health does not collect, store or share any personal information.</p>
+      <p><strong>Battery readings.</strong> The app reads your Mac&#x27;s battery capacity, charge cycles and temperature from macOS and keeps one reading a day in its own local storage on your Mac so it can show how your battery changes over time. This history never leaves your Mac unless you export it yourself.</p>
+      <p><strong>Network.</strong> Glass Battery Health does not connect to the internet.</p>
+      <p><strong>Notifications</strong> (optional) are created locally on your Mac.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal unreleased" id="relay">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Relay</h2>
+        <span class="badge">End-to-End Encrypted · Local Only</span>
+      </div>
+      <p>This policy covers Glass Relay for Mac and the Glass Relay app for Android phones. Glass Relay does not collect, store or share any personal information: everything goes only between your own phone and your own Mac.</p>
+      <p><strong>Notifications.</strong> The phone app reads your phone&#x27;s notifications (with the Notification access you give it) and sends them to the Mac you paired with, sealed end to end with keys made when you paired so only that Mac can read them. On the Mac they are kept in memory only and are gone when you quit. Apps you hide are not sent.</p>
+      <p><strong>Files, pictures, copied text and links.</strong> These go to your other device only when you send them, share them, or turn on the matching option (such as sending copied text and pictures from the Mac, off until you turn it on). Files arrive in the Downloads folder of the device that receives them. A link you share from the phone opens in your Mac&#x27;s browser.</p>
+      <p><strong>How it connects.</strong> Over Bluetooth, and over your local network when both devices are on the same one. Nothing goes through the internet or any server. Big files can go by AirDrop and Quick Share, which belong to Apple, Google and Samsung and work under their own policies.</p>
+      <p><strong>Kept on your devices.</strong> Each device keeps its own key, the paired device&#x27;s public key and name, and your settings. Nothing is held by the developer, so there is no account or server data to delete.</p>
+      <p><strong>No analytics, advertising or tracking</strong> of any kind.</p>
+    </div>
+  </section>
+
+  <section class="glass-card reveal unreleased" id="browser">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>Glass Browser</h2>
+        <span class="badge hybrid">On-Device + Optional Cloud</span>
+      </div>
+      <p>Glass Browser has no browsing analytics or advertising and does not send browsing data to the Glass developer. Websites and optional AI services receive information as described below and have their own policies. No Glass account is required.</p>
+
+      <h3>Browsing data on your Mac</h3>
+      <p>Regular tabs, spaces, bookmarks, history, website cookies and settings are kept on your Mac. Spaces keep separate website cookies and sign-ins. Passwords you choose to save or import are stored in the Mac&#x27;s Keychain. Glass does not operate a sync service for this data.</p>
+      <p>Private windows use temporary website data and do not add browsing history. Explicitly saved bookmarks, passwords and downloaded files remain after a private window closes. A Locked Space is different: it saves its tabs, bookmarks, history and supported sign-in cookies in an encrypted local vault for later use. It is unlocked with a separate password or supported Mac authentication. Some sites may require you to sign in again.</p>
+      <p>Local data remains until it is removed or replaced. Use History &gt; Show All History &gt; Clear History to remove browsing history. Delete bookmarks and saved passwords in their respective libraries. Deleting a Space removes its tabs and requests removal of that Space&#x27;s website data; it does not clear the shared history, bookmarks or saved passwords. Downloaded and exported files remain wherever you save them. Locked Space data remains in its encrypted vault between uses. Removing the application is not a promise that files, Keychain items or backups are erased.</p>
+      <p>When you choose a copy command, the copied material is placed on the macOS clipboard, where other software or macOS clipboard features may use it. Camera and microphone access is requested only for a website that asks and requires your approval. Websites you visit, searches you submit and files you upload are handled by those sites under their own policies.</p>
+
+      <h3>AI on your Mac</h3>
+      <p>On-device Apple Intelligence processes supported assistant requests on your Mac. Glass can also run a compatible model file on your Mac. You can import a file you already have or choose to download a starter model from Hugging Face. Downloading sends a file request to Hugging Face and its download infrastructure, which can see your IP address and the requested file. Glass verifies the downloaded model before making it available. Your prompts, conversations and tabs stay on your Mac when using this model. Optional Ollama and LM Studio connections send prompts and page material to their local server on this Mac. Those applications manage their own models, storage and behavior; requesting an Ollama model download contacts its model service. Using local AI does not itself send page content to a Glass server.</p>
+
+      <h3>Optional cloud AI</h3>
+      <p>The App Store version lets you choose OpenAI or Anthropic and connect your own API key. The selected provider is used for page summaries, questions, comparisons, space recaps, tab grouping and Do It. These connections are optional. Choosing a cloud provider does not automatically authorize sharing a page.</p>
+      <p>In Do It’s Chat mode, sending a message to a cloud model sends your typed text and recent turns in that conversation to your chosen provider. Chat uses text you enter. If you choose “Discuss this answer in Chat” after a browser task, its displayed question and answer become part of the conversation and can be included in later messages. Glass holds the chat for each open tab in memory during the session.</p>
+      <p>For page-based AI, Glass identifies the provider and the pages or tab details to be shared and asks for your approval. Summaries, questions and comparisons share text and links from the listed pages, along with your prompt and relevant conversation context. Space recaps and tab grouping share listed tab titles and site names. Do It’s Browser Task mode shares the approved tab&#x27;s text, titles, links and tool results, including pages visited during that task. It may open up to eight result tabs without reading those tabs. Other tabs and private or locked spaces are excluded from a Do It task. Clicks and form actions require separate approval. Stop ends further task activity; it cannot recall information already sent.</p>
+      <p>Cloud page reads omit editable field values and drafts. This does not remove personal information from other page text. Information you approve can include personal information visible on that page. URL and DNS screening blocks detected local and private network destinations, but WebKit resolves connections independently and can load subresources; the screening is not a network firewall or a guarantee against DNS rebinding.</p>
+      <p>API keys are stored in this Mac&#x27;s Keychain and are used to authenticate requests directly to the selected provider. They are not synced by Glass. Connecting or refreshing a model catalog contacts the provider without sending page content. Disconnect removes the usable credential from this Mac; provider-side records and account settings remain controlled by the provider.</p>
+      <p>Approved page content, prompts and account identifiers may be retained by the provider under its terms. Retention, training settings, billing and eligibility depend on the service and account: <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> and <a href="https://privacy.claude.com/">Anthropic</a>. Glass does not promise zero retention. OpenAI Responses requests use <code>store: false</code>; that setting does not override other provider retention rules. Use the provider&#x27;s account controls for its stored data and privacy choices.</p>
+      <p>Separately distributed personal builds may also offer ChatGPT account sign-in and Google Gemini. ChatGPT access and refresh tokens are stored in Keychain, and sign-in uses a temporary local callback. Disconnect attempts remote revocation and reports the result. Gemini API use is governed by <a href="https://ai.google.dev/gemini-api/terms">Google&#x27;s terms</a>, including account, age, region and use restrictions; Google may use unpaid API content to improve its products. These personal-build connections are not included in the App Store version.</p>
+
+      <h3>Connections to other AI apps</h3>
+      <p>AI Apps is off until you enable it. A compatible external AI app can start the connector bundled with Glass Browser and ask to use a Space. You approve access for each session and Space. The external app receives the page information it reads and follows its own provider&#x27;s policies. The connector does not expose Glass&#x27;s saved-password, history or bookmark libraries. Stop revokes session access; turning AI Apps off stops the local listener. This cannot erase data an external app already received.</p>
+      <p>The connector communicates with Glass Browser only over the Mac&#x27;s loopback interface. The Glass app group stores the shared appearance preference and the local connector&#x27;s port and authorization token. These connection details are removed when the listener stops normally. Browsing history, saved passwords and cloud API keys are not placed in the shared app group.</p>
+
+      <h3>Contact</h3>
+      <p>For help with Glass Browser or a privacy question, email <a href="mailto:hello@glassbureau.ca">hello@glassbureau.ca</a>. If you contact support, your email and the information you choose to include are received and used to answer your request. Do not send passwords or API keys.</p>
+      <span class="updated">Last updated: November 24, 2026</span>
+    </div>
+  </section>
+
+  <section class="glass-card reveal unreleased" id="more">
+    <div class="card-inner">
+      <div class="card-head">
+        <h2>More Glass apps</h2>
+      </div>
+      <p>More Glass apps are in development. Each app’s privacy details will appear on this page when it is released.</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Dylan Lazarus · Glass Bureau · Last updated December 2026</span>
+    <a href="index.html">Back to Glass Bureau</a>
+  </footer>
+</main>
+</div>
+
+<script>
+(() => {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const nav = document.getElementById('nav');
+  const progress = document.getElementById('progress');
+  const hero = document.getElementById('hero');
+  const heroBg = document.getElementById('heroBg');
+  const heroInner = document.getElementById('heroInner');
+
+  const onScroll = () => {
+    const y = window.scrollY;
+    nav.classList.toggle('scrolled', y > 24);
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
+    if (!reduced && y < hero.offsetHeight + 160) {
+      const k = Math.min(1, y / Math.max(1, hero.offsetHeight));
+      heroBg.style.transform = `translate3d(0, ${(k * 28).toFixed(1)}px, 0) scale(${(1.06 + k * 0.04).toFixed(3)})`;
+      heroInner.style.opacity = (1 - k * 0.85).toFixed(3);
+      heroInner.style.transform = `translate3d(0, ${(k * -22).toFixed(1)}px, 0) scale(${(1 - k * 0.05).toFixed(4)})`;
+    }
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const jumpLinks = Array.from(document.querySelectorAll('.jump-nav a'));
+  const sections = jumpLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const setActive = id => jumpLinks.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === id));
+  let lockUntil = 0;
+  jumpLinks.forEach(a => a.addEventListener('click', () => {
+    setActive(a.getAttribute('href'));
+    lockUntil = Date.now() + 700;
+  }));
+  const syncActive = () => {
+    if (!sections.length || Date.now() < lockUntil) return;
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 24) {
+      setActive('#' + sections[sections.length - 1].id);
+      return;
+    }
+    let current = sections[0];
+    for (const sec of sections) {
+      if (sec.getBoundingClientRect().top <= 220) current = sec;
+    }
+    setActive('#' + current.id);
+  };
+  syncActive();
+  window.addEventListener('scroll', syncActive, { passive: true });
+
+  const reveals = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window) || window.location.hash) {
+    reveals.forEach(el => el.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+    reveals.forEach(el => io.observe(el));
+  }
+
+  if (reduced) return;
+
+  const aurora = document.getElementById('aurora');
+  let tx = window.innerWidth / 2, ty = window.innerHeight / 3, ax = tx, ay = ty;
+  window.addEventListener('pointermove', e => {
+    tx = e.clientX; ty = e.clientY;
+    document.body.classList.add('pointer-active');
+  }, { passive: true });
+  (function tickAurora() {
+    ax += (tx - ax) * 0.08;
+    ay += (ty - ay) * 0.08;
+    aurora.style.transform = `translate3d(${ax.toFixed(1)}px, ${ay.toFixed(1)}px, 0)`;
+    requestAnimationFrame(tickAurora);
+  })();
+
+  document.querySelectorAll('.glass-card').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${(e.clientX - r.left).toFixed(1)}px`);
+      card.style.setProperty('--my', `${(e.clientY - r.top).toFixed(1)}px`);
+    }, { passive: true });
+  });
+
+  document.querySelectorAll('.magnetic').forEach(btn => {
+    btn.addEventListener('pointermove', e => {
+      const r = btn.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) * 0.14;
+      const dy = (e.clientY - (r.top + r.height / 2)) * 0.18;
+      btn.style.setProperty('--tx', `${dx.toFixed(1)}px`);
+      btn.style.setProperty('--ty', `${dy.toFixed(1)}px`);
+    }, { passive: true });
+    btn.addEventListener('pointerleave', () => {
+      btn.style.setProperty('--tx', '0px');
+      btn.style.setProperty('--ty', '0px');
+    });
+  });
+
+  const canvas = document.getElementById('caustics');
+  const ctx = canvas.getContext('2d');
+  let w = 0, h = 0, heroVisible = true;
+  const resize = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = hero.clientWidth; h = hero.clientHeight;
+    canvas.width = w * dpr; canvas.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  const motes = Array.from({ length: 24 }, () => ({
+    x: Math.random(), y: Math.random(),
+    r: 0.7 + Math.random() * 1.7,
+    vx: (Math.random() - 0.5) * 0.00016,
+    vy: -0.00010 - Math.random() * 0.00020,
+    phase: Math.random() * Math.PI * 2,
+    hue: Math.random() < 0.5 ? '52,232,158' : (Math.random() < 0.5 ? '45,212,191' : '146,140,255')
+  }));
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(e => { heroVisible = e[0].isIntersecting; }).observe(hero);
+  }
+
+  let t = 0;
+  (function draw() {
+    requestAnimationFrame(draw);
+    if (!heroVisible) return;
+    t += 0.006;
+    ctx.clearRect(0, 0, w, h);
+    const mx = (ax / Math.max(1, window.innerWidth) - 0.5) * 32;
+    const my = (ay / Math.max(1, window.innerHeight) - 0.5) * 20;
+    const ribbons = [
+      { y: 0.74, amp: 26, freq: 0.0024, speed: 1.0, color: 'rgba(52,232,158,0.14)', width: 1.3 },
+      { y: 0.80, amp: 22, freq: 0.0030, speed: -0.8, color: 'rgba(45,212,191,0.12)', width: 1.1 },
+      { y: 0.85, amp: 30, freq: 0.0020, speed: 0.6, color: 'rgba(146,140,255,0.14)', width: 1.4 }
+    ];
+    for (const rb of ribbons) {
+      ctx.beginPath();
+      for (let x = -20; x <= w + 20; x += 18) {
+        const y = h * rb.y + Math.sin(x * rb.freq + t * rb.speed) * rb.amp
+                + Math.cos(x * rb.freq * 0.55 - t * 0.7) * (rb.amp * 0.5) + my * 0.4;
+        if (x === -20) ctx.moveTo(x + mx * 0.3, y);
+        else ctx.lineTo(x + mx * 0.3, y);
+      }
+      ctx.strokeStyle = rb.color;
+      ctx.lineWidth = rb.width;
+      ctx.stroke();
+    }
+    for (const m of motes) {
+      m.x = (m.x + m.vx + 1) % 1;
+      m.y = (m.y + m.vy + 1) % 1;
+      const alpha = 0.16 + 0.30 * (0.5 + 0.5 * Math.sin(t * 2.2 + m.phase));
+      ctx.beginPath();
+      ctx.arc(m.x * w + mx * 0.2, m.y * h + my * 0.2, m.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${m.hue},${alpha.toFixed(3)})`;
+      ctx.fill();
+    }
+  })();
+})();
+</script>
+</body>
+</html>
